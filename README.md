@@ -1,4 +1,4 @@
-# F1 Race Winner Predictor
+# F1 Race Predictor
 
 An end-to-end Machine Learning pipeline that predicts the top ranked drivers for upcoming Formula 1 races based on historical data, qualifying grid positions, track characteristics, and live weather conditions.
 
