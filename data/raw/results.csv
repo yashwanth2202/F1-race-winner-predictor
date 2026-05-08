@@ -1,0 +1,301 @@
+season,round,driverId,constructorId,grid,position,status,points
+2021,1,hamilton,mercedes,2,1,Finished,25.0
+2021,1,max_verstappen,red_bull,1,2,Finished,18.0
+2021,1,bottas,mercedes,3,3,Finished,16.0
+2021,1,norris,mclaren,7,4,Finished,12.0
+2021,1,perez,red_bull,0,5,Finished,10.0
+2021,1,leclerc,ferrari,4,6,Finished,8.0
+2021,1,ricciardo,mclaren,6,7,Finished,6.0
+2021,1,sainz,ferrari,8,8,Finished,4.0
+2021,1,tsunoda,alphatauri,13,9,Finished,2.0
+2021,1,stroll,aston_martin,10,10,Finished,1.0
+2021,1,raikkonen,alfa,14,11,Finished,0.0
+2021,1,giovinazzi,alfa,12,12,+1 Lap,0.0
+2021,1,ocon,alpine,16,13,+1 Lap,0.0
+2021,1,russell,williams,15,14,+1 Lap,0.0
+2021,1,vettel,aston_martin,20,15,+1 Lap,0.0
+2021,1,mick_schumacher,haas,18,16,+1 Lap,0.0
+2021,1,gasly,alphatauri,5,17,Retired,0.0
+2021,1,latifi,williams,17,18,Retired,0.0
+2021,1,alonso,alpine,9,19,Brakes,0.0
+2021,1,mazepin,haas,19,20,Accident,0.0
+2021,2,max_verstappen,red_bull,3,1,Finished,25.0
+2021,2,hamilton,mercedes,1,2,Finished,19.0
+2021,2,norris,mclaren,7,3,Finished,15.0
+2021,2,leclerc,ferrari,4,4,Finished,12.0
+2021,2,sainz,ferrari,11,5,Finished,10.0
+2021,2,ricciardo,mclaren,6,6,Finished,8.0
+2021,2,gasly,alphatauri,5,7,Finished,6.0
+2021,2,stroll,aston_martin,10,8,Finished,4.0
+2021,2,ocon,alpine,9,9,Finished,2.0
+2021,2,alonso,alpine,15,10,Finished,1.0
+2021,2,perez,red_bull,2,11,Finished,0.0
+2021,2,tsunoda,alphatauri,20,12,Finished,0.0
+2021,2,raikkonen,alfa,16,13,Finished,0.0
+2021,2,giovinazzi,alfa,17,14,+1 Lap,0.0
+2021,2,vettel,aston_martin,0,15,Gearbox,0.0
+2021,2,mick_schumacher,haas,18,16,+2 Laps,0.0
+2021,2,mazepin,haas,19,17,+2 Laps,0.0
+2021,2,bottas,mercedes,8,18,Collision,0.0
+2021,2,russell,williams,12,19,Collision,0.0
+2021,2,latifi,williams,14,20,Collision,0.0
+2021,3,hamilton,mercedes,2,1,Finished,25.0
+2021,3,max_verstappen,red_bull,3,2,Finished,18.0
+2021,3,bottas,mercedes,1,3,Finished,16.0
+2021,3,perez,red_bull,4,4,Finished,12.0
+2021,3,norris,mclaren,7,5,Finished,10.0
+2021,3,leclerc,ferrari,8,6,Finished,8.0
+2021,3,ocon,alpine,6,7,Finished,6.0
+2021,3,alonso,alpine,13,8,Finished,4.0
+2021,3,ricciardo,mclaren,16,9,Finished,2.0
+2021,3,gasly,alphatauri,9,10,Finished,1.0
+2021,3,sainz,ferrari,5,11,Finished,0.0
+2021,3,giovinazzi,alfa,12,12,+1 Lap,0.0
+2021,3,vettel,aston_martin,10,13,+1 Lap,0.0
+2021,3,stroll,aston_martin,17,14,+1 Lap,0.0
+2021,3,tsunoda,alphatauri,14,15,+1 Lap,0.0
+2021,3,russell,williams,11,16,+1 Lap,0.0
+2021,3,mick_schumacher,haas,19,17,+2 Laps,0.0
+2021,3,latifi,williams,18,18,+2 Laps,0.0
+2021,3,mazepin,haas,20,19,+2 Laps,0.0
+2021,3,raikkonen,alfa,15,20,Collision damage,0.0
+2021,4,hamilton,mercedes,1,1,Finished,25.0
+2021,4,max_verstappen,red_bull,2,2,Finished,19.0
+2021,4,bottas,mercedes,3,3,Finished,15.0
+2021,4,leclerc,ferrari,4,4,Finished,12.0
+2021,4,perez,red_bull,8,5,Finished,10.0
+2021,4,ricciardo,mclaren,7,6,Finished,8.0
+2021,4,sainz,ferrari,6,7,Finished,6.0
+2021,4,norris,mclaren,9,8,+1 Lap,4.0
+2021,4,ocon,alpine,5,9,+1 Lap,2.0
+2021,4,gasly,alphatauri,12,10,+1 Lap,1.0
+2021,4,stroll,aston_martin,11,11,+1 Lap,0.0
+2021,4,raikkonen,alfa,17,12,+1 Lap,0.0
+2021,4,vettel,aston_martin,13,13,+1 Lap,0.0
+2021,4,russell,williams,15,14,+1 Lap,0.0
+2021,4,giovinazzi,alfa,14,15,+1 Lap,0.0
+2021,4,latifi,williams,19,16,+1 Lap,0.0
+2021,4,alonso,alpine,10,17,+1 Lap,0.0
+2021,4,mick_schumacher,haas,18,18,+2 Laps,0.0
+2021,4,mazepin,haas,20,19,+2 Laps,0.0
+2021,4,tsunoda,alphatauri,16,20,Electrical,0.0
+2021,5,max_verstappen,red_bull,2,1,Finished,25.0
+2021,5,sainz,ferrari,4,2,Finished,18.0
+2021,5,norris,mclaren,5,3,Finished,15.0
+2021,5,perez,red_bull,9,4,Finished,12.0
+2021,5,vettel,aston_martin,8,5,Finished,10.0
+2021,5,gasly,alphatauri,6,6,Finished,8.0
+2021,5,hamilton,mercedes,7,7,Finished,7.0
+2021,5,stroll,aston_martin,13,8,+1 Lap,4.0
+2021,5,ocon,alpine,11,9,+1 Lap,2.0
+2021,5,giovinazzi,alfa,10,10,+1 Lap,1.0
+2021,5,raikkonen,alfa,14,11,+1 Lap,0.0
+2021,5,ricciardo,mclaren,12,12,+1 Lap,0.0
+2021,5,alonso,alpine,17,13,+1 Lap,0.0
+2021,5,russell,williams,15,14,+1 Lap,0.0
+2021,5,latifi,williams,18,15,+1 Lap,0.0
+2021,5,tsunoda,alphatauri,16,16,+1 Lap,0.0
+2021,5,mazepin,haas,19,17,+3 Laps,0.0
+2021,5,mick_schumacher,haas,20,18,+3 Laps,0.0
+2021,5,bottas,mercedes,3,19,Wheel nut,0.0
+2021,5,leclerc,ferrari,1,20,Driveshaft,0.0
+2022,1,leclerc,ferrari,1,1,Finished,26.0
+2022,1,sainz,ferrari,3,2,Finished,18.0
+2022,1,hamilton,mercedes,5,3,Finished,15.0
+2022,1,russell,mercedes,9,4,Finished,12.0
+2022,1,kevin_magnussen,haas,7,5,Finished,10.0
+2022,1,bottas,alfa,6,6,Finished,8.0
+2022,1,ocon,alpine,11,7,Finished,6.0
+2022,1,tsunoda,alphatauri,16,8,Finished,4.0
+2022,1,alonso,alpine,8,9,Finished,2.0
+2022,1,zhou,alfa,15,10,Finished,1.0
+2022,1,mick_schumacher,haas,12,11,Finished,0.0
+2022,1,stroll,aston_martin,19,12,Finished,0.0
+2022,1,albon,williams,14,13,Finished,0.0
+2022,1,ricciardo,mclaren,18,14,Finished,0.0
+2022,1,norris,mclaren,13,15,Finished,0.0
+2022,1,latifi,williams,20,16,Finished,0.0
+2022,1,hulkenberg,aston_martin,17,17,Finished,0.0
+2022,1,perez,red_bull,4,18,Fuel pressure,0.0
+2022,1,max_verstappen,red_bull,2,19,Fuel pressure,0.0
+2022,1,gasly,alphatauri,10,20,Power Unit,0.0
+2022,2,max_verstappen,red_bull,4,1,Finished,25.0
+2022,2,leclerc,ferrari,2,2,Finished,19.0
+2022,2,sainz,ferrari,3,3,Finished,15.0
+2022,2,perez,red_bull,1,4,Finished,12.0
+2022,2,russell,mercedes,6,5,Finished,10.0
+2022,2,ocon,alpine,5,6,Finished,8.0
+2022,2,norris,mclaren,11,7,Finished,6.0
+2022,2,gasly,alphatauri,9,8,Finished,4.0
+2022,2,kevin_magnussen,haas,10,9,Finished,2.0
+2022,2,hamilton,mercedes,15,10,Finished,1.0
+2022,2,zhou,alfa,12,11,Finished,0.0
+2022,2,hulkenberg,aston_martin,17,12,Finished,0.0
+2022,2,stroll,aston_martin,13,13,+1 Lap,0.0
+2022,2,albon,williams,16,14,Collision damage,0.0
+2022,2,bottas,alfa,8,15,Cooling system,0.0
+2022,2,alonso,alpine,7,16,Water pump,0.0
+2022,2,ricciardo,mclaren,14,17,Gearbox,0.0
+2022,2,latifi,williams,18,18,Accident,0.0
+2022,2,tsunoda,alphatauri,19,19,Power Unit,0.0
+2022,2,mick_schumacher,haas,0,20,Withdrew,0.0
+2022,3,leclerc,ferrari,1,1,Finished,26.0
+2022,3,perez,red_bull,3,2,Finished,18.0
+2022,3,russell,mercedes,6,3,Finished,15.0
+2022,3,hamilton,mercedes,5,4,Finished,12.0
+2022,3,norris,mclaren,4,5,Finished,10.0
+2022,3,ricciardo,mclaren,7,6,Finished,8.0
+2022,3,ocon,alpine,8,7,Finished,6.0
+2022,3,bottas,alfa,12,8,Finished,4.0
+2022,3,gasly,alphatauri,11,9,Finished,2.0
+2022,3,albon,williams,20,10,Finished,1.0
+2022,3,zhou,alfa,14,11,Finished,0.0
+2022,3,stroll,aston_martin,19,12,Finished,0.0
+2022,3,mick_schumacher,haas,15,13,+1 Lap,0.0
+2022,3,kevin_magnussen,haas,16,14,+1 Lap,0.0
+2022,3,tsunoda,alphatauri,13,15,+1 Lap,0.0
+2022,3,latifi,williams,18,16,+1 Lap,0.0
+2022,3,alonso,alpine,10,17,+1 Lap,0.0
+2022,3,max_verstappen,red_bull,2,18,Fuel leak,0.0
+2022,3,vettel,aston_martin,17,19,Accident,0.0
+2022,3,sainz,ferrari,9,20,Spun off,0.0
+2022,4,max_verstappen,red_bull,1,1,Finished,26.0
+2022,4,perez,red_bull,3,2,Finished,18.0
+2022,4,norris,mclaren,5,3,Finished,15.0
+2022,4,russell,mercedes,11,4,Finished,12.0
+2022,4,bottas,alfa,7,5,Finished,10.0
+2022,4,leclerc,ferrari,2,6,Finished,8.0
+2022,4,tsunoda,alphatauri,12,7,Finished,6.0
+2022,4,vettel,aston_martin,13,8,Finished,4.0
+2022,4,kevin_magnussen,haas,8,9,Finished,2.0
+2022,4,stroll,aston_martin,15,10,+1 Lap,1.0
+2022,4,albon,williams,18,11,+1 Lap,0.0
+2022,4,gasly,alphatauri,17,12,+1 Lap,0.0
+2022,4,hamilton,mercedes,14,13,+1 Lap,0.0
+2022,4,ocon,alpine,16,14,+1 Lap,0.0
+2022,4,zhou,alfa,0,15,+1 Lap,0.0
+2022,4,latifi,williams,19,16,+1 Lap,0.0
+2022,4,mick_schumacher,haas,10,17,+1 Lap,0.0
+2022,4,ricciardo,mclaren,6,18,+1 Lap,0.0
+2022,4,alonso,alpine,9,19,Collision damage,0.0
+2022,4,sainz,ferrari,4,20,Collision,0.0
+2022,5,max_verstappen,red_bull,3,1,Finished,26.0
+2022,5,leclerc,ferrari,1,2,Finished,18.0
+2022,5,sainz,ferrari,2,3,Finished,15.0
+2022,5,perez,red_bull,4,4,Finished,12.0
+2022,5,russell,mercedes,12,5,Finished,10.0
+2022,5,hamilton,mercedes,6,6,Finished,8.0
+2022,5,bottas,alfa,5,7,Finished,6.0
+2022,5,ocon,alpine,20,8,Finished,4.0
+2022,5,albon,williams,18,9,Finished,2.0
+2022,5,stroll,aston_martin,0,10,Finished,1.0
+2022,5,alonso,alpine,11,11,Finished,0.0
+2022,5,tsunoda,alphatauri,9,12,Finished,0.0
+2022,5,ricciardo,mclaren,14,13,Finished,0.0
+2022,5,latifi,williams,19,14,Finished,0.0
+2022,5,mick_schumacher,haas,15,15,Finished,0.0
+2022,5,kevin_magnussen,haas,16,16,Front wing,0.0
+2022,5,vettel,aston_martin,0,17,Collision,0.0
+2022,5,gasly,alphatauri,7,18,Suspension,0.0
+2022,5,norris,mclaren,8,19,Collision,0.0
+2022,5,zhou,alfa,17,20,Water leak,0.0
+2023,1,max_verstappen,red_bull,1,1,Finished,25.0
+2023,1,perez,red_bull,2,2,Finished,18.0
+2023,1,alonso,aston_martin,5,3,Finished,15.0
+2023,1,sainz,ferrari,4,4,Finished,12.0
+2023,1,hamilton,mercedes,7,5,Finished,10.0
+2023,1,stroll,aston_martin,8,6,Finished,8.0
+2023,1,russell,mercedes,6,7,Finished,6.0
+2023,1,bottas,alfa,12,8,Finished,4.0
+2023,1,gasly,alpine,20,9,Finished,2.0
+2023,1,albon,williams,15,10,Finished,1.0
+2023,1,tsunoda,alphatauri,14,11,Finished,0.0
+2023,1,sargeant,williams,16,12,Lapped,0.0
+2023,1,kevin_magnussen,haas,17,13,Lapped,0.0
+2023,1,de_vries,alphatauri,19,14,Lapped,0.0
+2023,1,hulkenberg,haas,10,15,Lapped,0.0
+2023,1,zhou,alfa,13,16,Lapped,0.0
+2023,1,norris,mclaren,11,17,Lapped,0.0
+2023,1,ocon,alpine,9,18,Retired,0.0
+2023,1,leclerc,ferrari,3,19,Retired,0.0
+2023,1,piastri,mclaren,18,20,Retired,0.0
+2023,2,perez,red_bull,1,1,Finished,25.0
+2023,2,max_verstappen,red_bull,15,2,Finished,19.0
+2023,2,alonso,aston_martin,2,3,Finished,15.0
+2023,2,russell,mercedes,3,4,Finished,12.0
+2023,2,hamilton,mercedes,7,5,Finished,10.0
+2023,2,sainz,ferrari,4,6,Finished,8.0
+2023,2,leclerc,ferrari,12,7,Finished,6.0
+2023,2,ocon,alpine,6,8,Finished,4.0
+2023,2,gasly,alpine,9,9,Finished,2.0
+2023,2,kevin_magnussen,haas,13,10,Finished,1.0
+2023,2,tsunoda,alphatauri,16,11,Finished,0.0
+2023,2,hulkenberg,haas,10,12,Finished,0.0
+2023,2,zhou,alfa,11,13,Finished,0.0
+2023,2,de_vries,alphatauri,18,14,Finished,0.0
+2023,2,piastri,mclaren,8,15,Finished,0.0
+2023,2,sargeant,williams,20,16,Finished,0.0
+2023,2,norris,mclaren,19,17,Finished,0.0
+2023,2,bottas,alfa,14,18,Lapped,0.0
+2023,2,albon,williams,17,19,Retired,0.0
+2023,2,stroll,aston_martin,5,20,Retired,0.0
+2023,3,max_verstappen,red_bull,1,1,Finished,25.0
+2023,3,hamilton,mercedes,3,2,Finished,18.0
+2023,3,alonso,aston_martin,4,3,Finished,15.0
+2023,3,stroll,aston_martin,6,4,Finished,12.0
+2023,3,perez,red_bull,20,5,Finished,11.0
+2023,3,norris,mclaren,13,6,Finished,8.0
+2023,3,hulkenberg,haas,10,7,Finished,6.0
+2023,3,piastri,mclaren,16,8,Finished,4.0
+2023,3,zhou,alfa,17,9,Finished,2.0
+2023,3,tsunoda,alphatauri,12,10,Finished,1.0
+2023,3,bottas,alfa,19,11,Finished,0.0
+2023,3,sainz,ferrari,5,12,Finished,0.0
+2023,3,gasly,alpine,9,13,Retired,0.0
+2023,3,ocon,alpine,11,14,Retired,0.0
+2023,3,de_vries,alphatauri,15,15,Retired,0.0
+2023,3,sargeant,williams,18,16,Retired,0.0
+2023,3,kevin_magnussen,haas,14,17,Retired,0.0
+2023,3,russell,mercedes,2,18,Retired,0.0
+2023,3,albon,williams,8,19,Retired,0.0
+2023,3,leclerc,ferrari,7,20,Retired,0.0
+2023,4,perez,red_bull,3,1,Finished,25.0
+2023,4,max_verstappen,red_bull,2,2,Finished,18.0
+2023,4,leclerc,ferrari,1,3,Finished,15.0
+2023,4,alonso,aston_martin,6,4,Finished,12.0
+2023,4,sainz,ferrari,4,5,Finished,10.0
+2023,4,hamilton,mercedes,5,6,Finished,8.0
+2023,4,stroll,aston_martin,9,7,Finished,6.0
+2023,4,russell,mercedes,11,8,Finished,5.0
+2023,4,norris,mclaren,7,9,Finished,2.0
+2023,4,tsunoda,alphatauri,8,10,Finished,1.0
+2023,4,piastri,mclaren,10,11,Finished,0.0
+2023,4,albon,williams,12,12,Finished,0.0
+2023,4,kevin_magnussen,haas,16,13,Finished,0.0
+2023,4,gasly,alpine,17,14,Finished,0.0
+2023,4,ocon,alpine,19,15,Finished,0.0
+2023,4,sargeant,williams,14,16,Finished,0.0
+2023,4,hulkenberg,haas,20,17,Lapped,0.0
+2023,4,bottas,alfa,13,18,Lapped,0.0
+2023,4,zhou,alfa,15,19,Retired,0.0
+2023,4,de_vries,alphatauri,18,20,Retired,0.0
+2023,5,max_verstappen,red_bull,9,1,Finished,26.0
+2023,5,perez,red_bull,1,2,Finished,18.0
+2023,5,alonso,aston_martin,2,3,Finished,15.0
+2023,5,russell,mercedes,6,4,Finished,12.0
+2023,5,sainz,ferrari,3,5,Finished,10.0
+2023,5,hamilton,mercedes,13,6,Finished,8.0
+2023,5,leclerc,ferrari,7,7,Finished,6.0
+2023,5,gasly,alpine,5,8,Finished,4.0
+2023,5,ocon,alpine,8,9,Finished,2.0
+2023,5,kevin_magnussen,haas,4,10,Finished,1.0
+2023,5,tsunoda,alphatauri,17,11,Finished,0.0
+2023,5,stroll,aston_martin,18,12,Finished,0.0
+2023,5,bottas,alfa,10,13,Finished,0.0
+2023,5,albon,williams,11,14,Finished,0.0
+2023,5,hulkenberg,haas,12,15,Finished,0.0
+2023,5,zhou,alfa,14,16,Finished,0.0
+2023,5,norris,mclaren,16,17,Finished,0.0
+2023,5,de_vries,alphatauri,15,18,Finished,0.0
+2023,5,piastri,mclaren,19,19,Lapped,0.0
+2023,5,sargeant,williams,20,20,Lapped,0.0

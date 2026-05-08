@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@300;400;600;700;900&display=swap');
+
+:root {
+  --f1-red: #E10600;
+  --f1-black: #15151E;
+  --f1-dark-grey: #1F1F27;
+  --f1-grey: #38383F;
+  --f1-white: #FFFFFF;
+  --f1-silver: #D0D0D2;
+  --glass-bg: rgba(31, 31, 39, 0.8);
+  --border-radius: 4px; /* F1 uses sharper edges */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Titillium Web', sans-serif;
+  background-color: var(--f1-black);
+  color: var(--f1-white);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.dashboard-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 1rem 4rem 1rem;
+}
+
+header {
+  border-bottom: 6px solid var(--f1-red);
+  padding: 1.5rem 0;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 2rem;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+.logo span {
+  color: var(--f1-red);
+}
+
+.track-selector {
+  background: var(--f1-black);
+  color: var(--f1-white);
+  border: 1px solid var(--f1-grey);
+  padding: 0.5rem 1rem;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-radius: var(--border-radius);
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.track-selector:hover, .track-selector:focus {
+  border-color: var(--f1-red);
+}
+
+.f1-card {
+  background: var(--f1-dark-grey);
+  border-top-right-radius: 20px;
+  border-bottom: 2px solid var(--f1-grey);
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.f1-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, transparent 50%, var(--f1-grey) 50%);
+}
+
+.hero-winner {
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  border-left: 10px solid var(--f1-red);
+}
+
+.winner-info h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  color: var(--f1-white);
+  opacity: 0.8;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.winner-name {
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 0.9;
+  text-transform: uppercase;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.prediction-grid {
+  display: grid;
+  grid-template-columns: 2.5fr 1fr;
+  gap: 1.5rem;
+}
+
+.rankings-table {
+  width: 100%;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px;
+  padding: 1rem;
+  background: var(--f1-grey);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  border-top-right-radius: 10px;
+}
+
+.ranking-row {
+  display: grid;
+  grid-template-columns: 80px 1fr 100px 100px;
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid var(--f1-grey);
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.ranking-row:hover {
+  background: rgba(225, 6, 0, 0.05);
+}
+
+.rank-num {
+  font-weight: 900;
+  font-size: 1.5rem;
+  font-style: italic;
+}
+
+.rank-num.top-1 { color: var(--f1-red); border-left: 4px solid var(--f1-red); padding-left: 10px; }
+
+.driver-name {
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.stats-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.stat-item {
+  border-left: 3px solid var(--f1-red);
+  padding-left: 1rem;
+  margin-bottom: 1rem;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  color: var(--f1-silver);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+footer {
+  margin-top: 4rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--f1-grey);
+  text-align: center;
+  color: var(--f1-silver);
+  font-size: 0.9rem;
+}
+
+.loading-container {
+  height: 100vh;
+  background: var(--f1-black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader-bar {
+  width: 200px;
+  height: 4px;
+  background: var(--f1-grey);
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.loader-progress {
+  position: absolute;
+  height: 100%;
+  width: 50%;
+  background: var(--f1-red);
+  animation: slide 1s infinite linear;
+}
+
+@keyframes slide {
+  from { left: -50%; }
+  to { left: 100%; }
+}
+
+@media (max-width: 768px) {
+  .prediction-grid, .hero-winner {
+    grid-template-columns: 1fr;
+  }
+  .winner-name {
+    font-size: 3rem;
+  }
+}

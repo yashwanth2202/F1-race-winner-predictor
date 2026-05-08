@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# FastF1 cache (large binary files)
+data/fastf1_http_cache.sqlite
+data/2023/
+data/2024/
+data/2026/
+
+# Node
+dashboard/node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug/scratch files
+debug_*.py
+test_schedule.py
+implementation_plan.md
+task.md
